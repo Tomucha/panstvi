@@ -1,0 +1,59 @@
+Textury a modely vybavení
+  Poly Haven, CC0, https://polyhaven.com
+  Textury:
+  brown_leather, checkered_pavement_tiles, curly_teddy_natural, dark_wood, gravel_floor_02, herringbone_parquet,
+  long_white_tiles, marble_01, medieval_red_brick, oak_veneer_01, old_wooden_floor_01, plastered_wall_04,
+  rough_linen, slate_floor_02, velour_velvet, whitewashed_brick, wood_floor_worn, worn_brick_floor,
+  worn_plaster_wall
+  Modely:
+  antique_ceramic_vase_01, antique_estoc, ArmChair_01, barrel_stove, book_encyclopedia_set_01, brass_candleholders,
+  brass_goblets, brass_pan_01, brass_pot_01, brass_pot_02, brass_vase_01, brass_vase_02, bull_head,
+  carved_wooden_elephant, carved_wooden_plate, Chandelier_01, Chandelier_02, Chandelier_03, chess_set,
+  chinese_screen_panels, ClassicConsole_01, ClassicNightstand_01, dining_chair_02, fancy_picture_frame_01,
+  fancy_picture_frame_02, gothic_coffee_table, gothic_statue, GothicBed_01, GothicCabinet_01, GothicCommode_01,
+  GreenChair_01, hanging_picture_frame_03, horse_head, horse_statue_01, jug_01, Lantern_01, lantern_chandelier_01,
+  lion_head, mantel_clock_01, marble_bust_01, metal_jug, old_bed_frame, ornate_mirror_01, Ottoman_01,
+  painted_wooden_bench, painted_wooden_cabinet, painted_wooden_cabinet_02, painted_wooden_chair_02, potted_plant_01,
+  potted_plant_02, Rockingchair_01, round_wooden_table_01, side_table_tall_01, Sofa_01, sofa_02, spinning_wheel_01,
+  standing_picture_frame_01, tea_set_01, treasure_chest, vintage_cabinet_01, vintage_grandfather_clock_01,
+  vintage_microscope, vintage_oil_lamp, vintage_suitcase, vintage_wooden_drawer_01, wicker_basket_01,
+  wicker_basket_02, wine_barrel_01, wooden_bookshelf_worn, wooden_bucket_01, wooden_bucket_02, wooden_candlestick,
+  wooden_crate_01, wooden_crate_02, wooden_ladder_02, wooden_stool_01, wooden_table_02, WoodenChair_01,
+  WoodenTable_01
+
+Obrazy na zdech (picture_*)
+  The Art Institute of Chicago, volná díla, CC0, https://www.artic.edu/open-access/open-access-images
+  Adolphe Schreyer: Man with Lance Riding through the Snow (1885), https://www.artic.edu/artworks/895
+  Aelbert Cuyp: A View of Vianen with a Herdsman and Cattle by a River (1650), https://www.artic.edu/artworks/181702
+  Anthony van Dyck: Helena Tromper Du Bois (1636), https://www.artic.edu/artworks/866
+  Charles B. Lawrence: Point Breeze, the Estate of Joseph Napoleon Bonaparte at Bordentown, New Jersey (1820), https://www.artic.edu/artworks/69538
+  George Inness: A Marine (1875), https://www.artic.edu/artworks/68792
+  George Inness: Crossing the Ford (1848), https://www.artic.edu/artworks/94127
+  George Inness: The Old Mill (1849), https://www.artic.edu/artworks/30701
+  Gilbert Stuart: Major-General Henry Dearborn (1812), https://www.artic.edu/artworks/69619
+  John F. Francis: Wine, Cheese, and Fruit (1857), https://www.artic.edu/artworks/131407
+  John Jackson: Portrait of the Artist (1835), https://www.artic.edu/artworks/40652
+  John Singleton Copley: Joseph Gerrish (1770), https://www.artic.edu/artworks/6835
+  John Singleton Copley: Mrs. Daniel Hubbard (Mary Greene) (1764), https://www.artic.edu/artworks/59787
+  John Singleton Copley: Mrs. Henry Hill (Anna Barrett) (1770), https://www.artic.edu/artworks/11003
+  John Smibert: Richard Bill (1733), https://www.artic.edu/artworks/49702
+  Joseph Blackburn: Abigail Chesebrough (Mrs. Alexander Grant) (1754), https://www.artic.edu/artworks/102777
+  Joseph Mallord William Turner: Valley of Aosta: Snowstorm, Avalanche, and Thunderstorm (1837), https://www.artic.edu/artworks/109938
+  Mélanie de Comoléra: Still Life with Grapes and Flowers (1832), https://www.artic.edu/artworks/265263
+  Paul Bril: Landscape with Hunters (1619), https://www.artic.edu/artworks/209969
+  Pieter Gerritsz. van Roestraeten: Still Life with Ostrich Egg Cup and the Whitfield Heirlooms (1680), https://www.artic.edu/artworks/198905
+  Raphaelle Peale: Still Life—Strawberries, Nuts, &c. (1822), https://www.artic.edu/artworks/120154
+  Salomon van Ruysdael: River Landscape with a View of Naarden (1642), https://www.artic.edu/artworks/238272
+  Sir Thomas Lawrence: Anna Maria Dashwood, later Marchioness of Ely (1810), https://www.artic.edu/artworks/75374
+  Sir Thomas Lawrence: Isabella Wolff (1815), https://www.artic.edu/artworks/4773
+  Style of John Constable: Hampstead, Stormy Sky (1814), https://www.artic.edu/artworks/47582
+  Thomas Birch: Capture of the Tripoli by the Enterprise (1812), https://www.artic.edu/artworks/120163
+  Thomas Cole: New England Scenery (1839), https://www.artic.edu/artworks/57163
+  Thomas Doughty: Landscape with Dog (1832), https://www.artic.edu/artworks/120081
+  Thomas Sully: Mrs. Klapp (Anna Milnor) (1814), https://www.artic.edu/artworks/72375
+
+Rámy obrazů, dům, ostatní nábytek, tapety, koberce a hřbety knih jsou vlastní, vyrábí je src/render/shell a skripty v tool.
+
+Zvuky: kroky, dveře a vrzání jsou z balíčků Kenney RPG Audio a Impact Sounds, CC0,
+https://kenney.nl/assets/rpg-audio, https://kenney.nl/assets/impact-sounds. Bouře, hrom, oheň, hodiny a zvuky divných
+místností jsou vlastní, vyrábí je audio/recipes.py.

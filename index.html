@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Panství</title>
+  <meta name="claude:search" content="Procházka nekonečným staroanglickým domem z roku 1890 ve 3D z vlastního pohledu. Dům se generuje z čísla domu: knihovny, salony, hala se schodištěm, ložnice, kuchyně, sklep a půda, krby a svíčky, za okny bouřka, kroky, vrzání a hromy. Mapa v rohu se postupně odkrývá a ukazuje cestu zpátky na začátek. Čím dál od začátku, tím častější a divnější místnosti: prázdný pokoj se soškou na sloupku, rakev mezi svícemi, nábytek, který se vznáší, točí a třese. Chodí se klávesnicí a myší nebo dotykem.">
+  <link rel="icon" href="data:,">
+  <script type="module" crossorigin src="./assets/index-Ds4QXHSp.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Bw3PqlZ5.css">
+</head>
+<body>
+  <div id="canvas"></div>
+  <div id="overlay"></div>
+  <canvas id="map" hidden></canvas>
+  <div id="counter" hidden></div>
+  <div id="loading" hidden></div>
+  <form id="menu">
+    <img src="./menu.jpg" alt="">
+    <h1>Panství</h1>
+    <p>Bouřlivý večer v domě, který nikde nekončí.</p>
+    <p class="keyboard">Chodí se klávesami W, A, S a D, rozhlíží se myší, Shift běží. Na dotykovém displeji levá půlka chodí a pravá se rozhlíží. Dveře se otevřou samy. Domeček na mapě je místo, kde začínáš. M vypne zvuk.</p>
+    <div class="choices">
+      <button type="submit">Vejít</button>
+      <label>Číslo domu <input id="seed" name="dum" type="number" step="1" value="1890" required></label>
+      <label>Kvalita
+        <select id="quality" name="kvalita">
+          <option value="">podle zařízení</option>
+          <option value="nizka">nízká</option>
+          <option value="stredni">střední</option>
+          <option value="vysoka">vysoká</option>
+        </select>
+      </label>
+      <label>Hlasitost <input id="volume" name="hlasitost" type="range" min="0" max="100" step="5" value="80"></label>
+      <label><input id="speed" type="checkbox" name="pocitadlo" value="ano" checked> ukazovat rychlost</label>
+    </div>
+  </form>
+</body>
+</html>
